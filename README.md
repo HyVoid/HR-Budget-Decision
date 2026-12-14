@@ -5,7 +5,7 @@ An **HR Budget Audit and Decision Support Excel Workbook (`.xlsx`)** built for H
 
 **Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/HR-Budget-Decision-/) — Explore a representative three-layer HR budget review workflow in your browser to see how numerical validation, benchmark flags, and management decisions stay cleanly separated. This browser trial demonstrates the problem-solving process; it does not include the full 10-worksheet Excel architecture, structured `tbl_*` audit tables, reference library governance, or permanent local audit archiving.
 
-**Use the Excel workbench:** [Get the HR Budget Audit & Decision Support Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/sdqrkn?utm_source=github&utm_medium=GitHub%20README) — Run recurring HR budget reviews locally on your own headcount, compensation, and departmental OPEX records while maintaining traceable audit documentation offline.
+**Use the Excel workbench:** [Get the HR Budget Audit & Decision Support Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/sdqrkn?utm_source=github&utm_medium=GitHub%20README) — Run recurring HR budget reviews locally on your own headcount, compensation, and departmental OPEX records while maintaining traceable audit documentation offline, backed by a 30-day money-back guarantee.
 
 ## Browser Demo vs. Excel Workbook at a Glance
 
