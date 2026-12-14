@@ -1,0 +1,110 @@
+name: "Product Bug Report"
+description: "Report a reproducible issue in the HR Budget Decision tool."
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve this tool. Please report one issue per submission.
+        Do not include personal data, employee records, payroll data, credentials, or confidential business information.
+        Use fabricated or fully de-identified examples only.
+
+  - type: dropdown
+    id: workflow
+    attributes:
+      label: "Which workflow area is affected?"
+      options:
+        - "Headcount planning"
+        - "Compensation or payroll budgeting"
+        - "Department or cost-center allocation"
+        - "Scenario comparison"
+        - "Dashboard or reporting"
+        - "Data import or validation"
+        - "Other"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: "Where did the issue occur?"
+      options:
+        - "Microsoft Excel for Windows"
+        - "Microsoft Excel for Mac"
+        - "Excel for the web"
+        - "Free browser-based demo"
+        - "Google Sheets / imported workbook"
+        - "Other / not sure"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: "Workbook or demo version"
+      description: "Include the download date, workbook build, or Excel version if known."
+      placeholder: "e.g. downloaded 2026-12-14; Excel 365"
+    validations:
+      required: true
+
+  - type: input
+    id: worksheet
+    attributes:
+      label: "Affected worksheet, field, or dashboard"
+      placeholder: "e.g. Headcount Plan, Inputs, or Dashboard KPI"
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: "What happened?"
+      description: "Describe the task you were trying to complete using synthetic or de-identified data."
+      placeholder: "I entered fabricated sample data and noticed..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: "Expected result vs. actual result"
+      description: "Include the exact error text or output difference. Do not include confidential values."
+      placeholder: |
+        Expected:
+        Actual:
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction_steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "List the smallest repeatable sequence using synthetic or de-identified data."
+      placeholder: |
+        1. Open the relevant worksheet or demo.
+        2. Enter fabricated sample values.
+        3. Run the calculation or scenario.
+        4. Observe the unexpected result.
+    validations:
+      required: true
+
+  - type: textarea
+    id: safe_example
+    attributes:
+      label: "Safe sample data (optional)"
+      description: "Share column names and fabricated sample rows only. Never paste raw HR, payroll, employee, or financial records."
+      placeholder: |
+        Column names:
+        Fabricated example rows:
+        Approximate row count:
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: "Privacy confirmation"
+      options:
+        - label: "I confirm this report contains no personal data, credentials, confidential records, or unredacted business documents."
+          required: true
