@@ -416,9 +416,9 @@ Theseus Workshop turns established business and operational logic into practical
 
 If your HR budget review connects to workforce capacity planning, employee performance tracking, cross-entity cost allocation, or cash-flow forecasting, these adjacent tools cover related management workflows:
 
-* [**workforce-planning-payroll-excel-dashboard**](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard) — Consolidates payroll spending, annual contracted hours, overtime ratios, and workforce utilization into one cross-department capacity planning framework.
+* [**workforce-payroll-planning-**](https://github.com/HyVoid/workforce-payroll-planning-) — Consolidates payroll spending, annual contracted hours, overtime ratios, and workforce utilization into one cross-department capacity planning framework.
 
-* [**employee-performance-dashboard-excel**](https://github.com/HyVoid/employee-performance-dashboard-excel) — Connects annual work planning, task execution tracking, RAG schedule alerts, and two-layer weighted performance evaluations into one workflow.
+* [**Employee-Performance-Review**](https://github.com/HyVoid/Employee-Performance-Review) — Connects annual work planning, task execution tracking, RAG schedule alerts, and two-layer weighted performance evaluations into one workflow.
 
 * [**multi-entity-expense-allocation**](https://github.com/HyVoid/multi-entity-expense-allocation) — Allocates shared corporate or vendor invoices across multiple legal entities and operating units using configurable, auditable methodologies.
 
