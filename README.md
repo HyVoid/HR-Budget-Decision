@@ -3,9 +3,9 @@
 
 An **HR Budget Audit and Decision Support Excel Workbook (`.xlsx`)** built for HR managers, HR business partners, financial controllers, FP&A analysts, internal auditors, and management consultants. It connects **automated workforce, compensation, HR OPEX, cost allocation, and year-over-year variance validation** with a **documented professional reference library**, **consultant benchmark assessments**, and a **traceable management decision dashboard** inside one structured offline workbook.
 
-**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/HR-Budget-Decision/) — Explore a representative three-layer HR budget review workflow in your browser to see how numerical validation, benchmark flags, and management decisions stay cleanly separated. This browser trial demonstrates the problem-solving process; it does not include the full 10-worksheet Excel architecture, structured `tbl_*` audit tables, reference library governance, or permanent local audit archiving.
+**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/HR-Budget-Decision/). Explore a representative three-layer HR budget review workflow in your browser to see how numerical validation, benchmark flags, and management decisions stay cleanly separated. This browser trial demonstrates the problem-solving process; it does not include the full 10-worksheet Excel architecture, structured `tbl_*` audit tables, reference library governance, or permanent local audit archiving.
 
-**Use the Excel workbench:** [Get the HR Budget Audit & Decision Support Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/sdqrkn?utm_source=github&utm_medium=GitHub%20README) — Run recurring HR budget reviews locally on your own headcount, compensation, and departmental OPEX records while maintaining traceable audit documentation offline, backed by a 30-day money-back guarantee.
+**Use the Excel workbench:** [Get the HR Budget Audit & Decision Support Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/sdqrkn?utm_source=github&utm_medium=GitHub%20README). Run recurring HR budget reviews locally on your own headcount, compensation, and departmental OPEX records while maintaining traceable audit documentation offline, backed by a 30-day money-back guarantee.
 
 ## Browser Demo vs. Excel Workbook at a Glance
 
@@ -404,13 +404,13 @@ This product is maintained and improved through practical use and user feedback.
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-* **Get this tool:** [HR Budget Audit & Decision Support Excel Workbook](https://theseusworkshop.com/l/sdqrkn?utm_source=github&utm_medium=GitHub%20README)
-
-* **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+- **Get this workbook:** [View HR Budget Audit & Decision Support Tool in the Workshop](https://theseusworkshop.com/l/sdqrkn?utm_source=github&utm_medium=GitHub%20README)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -430,16 +430,19 @@ The files in this repository are licensed under the **Apache License 2.0**.
 
 See the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) (or the repository's `LICENSE` file) for the complete license terms. You are free to use, modify, and distribute repository materials covered by this license in accordance with its terms. If packaged Excel deliverables downloaded via external store listings specify additional or separate terms, refer to the license documentation included with that package.
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View HR Budget Audit & Decision Support Tool in the Workshop](https://theseusworkshop.com/l/sdqrkn?utm_source=github&utm_medium=GitHub%20README) to inspect workbook previews and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+---
 
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
 
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
-
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your HR budget reviews clearer, smoother, and more rewarding.
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
